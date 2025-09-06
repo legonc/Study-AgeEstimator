@@ -1,0 +1,23 @@
+[project]
+name = "study-cv"
+version = "0.1.0"
+
+author = [{ name = "Дмитрий Бервинов" }]
+
+license = { text = "MIT" }
+description = "Data Science проект"
+readme = "README.md"
+requires-python = ">=3.11.9"
+dependencies = [
+    "jupyterlab>=4.4.7",
+    "matplotlib>=3.10.6",
+    "notebook>=7.4.5",
+    "numpy>=2.3.2",
+    "pandas>=2.3.2",
+    "pip>=25.2",
+    "scikit-learn>=1.7.1",
+    "scipy>=1.16.1",
+    "seaborn>=0.13.2",
+    "uv>=0.8.15",
+]
+
